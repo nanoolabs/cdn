@@ -3,7 +3,7 @@
   "name": "nanoo-cdn",
   "version": "2.2.7",
   "description": "Provide access to a private Backblaze B2 bucket via a Cloudflare Worker",
-  "packageManager": "pnpm@11.16.0",
+  "packageManager": "pnpm@11.29.1",
   "scripts": {
     "format": "prettier --write '**/*.{js,json,md}'",
     "format:check": "prettier --check '**/*.{js,json,md}'",
