@@ -11,7 +11,7 @@ upload_source_maps = true
 # Public configuration; keep B2_APPLICATION_KEY in Wrangler secrets.
 [vars]
 # Backblaze B2 origin
-B2_APPLICATION_KEY_ID = "0038f4a4d378b380000000013"
+B2_APPLICATION_KEY_ID = "0038f4a4d378b380000000017"
 B2_ENDPOINT = "s3.eu-central-003.backblazeb2.com"
 # Set BUCKET_NAME to:
 #   "A Backblaze B2 bucket name" - direct all requests to the specified bucket
