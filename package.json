@@ -11,7 +11,7 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "build": "wrangler build",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit -p jsconfig.json"
   },
   "author": "Adnan Slamet Wibowo <adnan@nanoolabs.dev>",
   "contributors": [
