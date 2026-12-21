@@ -1,0 +1,34 @@
+{
+  "private": true,
+  "description": "Provide access to a private Backblaze B2 bucket via a Cloudflare Worker",
+  "packageManager": "pnpm@12.30.1",
+  "scripts": {
+    "format": "prettier --cache --write '**/*.{js,json,md}'",
+    "format:check": "prettier --cache --check '**/*.{js,json,md}'",
+    "format:changed": "git diff --name-only --diff-filter=d HEAD -z | xargs -0 -r prettier --cache --write --ignore-unknown",
+    "prepare": "husky",
+    "setup": "cp .dev.vars.example .dev.vars",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "wrangler build",
+    "typecheck": "tsc --noEmit"
+  },
+  "author": "Adnan Slamet Wibowo <adnan@nanoolabs.dev>",
+  "contributors": [
+    "Pat Patterson <pat@backblaze.com>"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.3",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.171.0"
+  },
+  "dependencies": {
+    "aws4fetch": "~1.0.20"
+  },
+  "lint-staged": {
+    "*": "prettier --cache --ignore-unknown --write"
+  }
+}

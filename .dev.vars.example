@@ -1,0 +1,24 @@
+# Nanoo CDN; local development environment.
+# Copy this file to .dev.vars (or run `pnpm run setup`) and fill in values.
+# .dev.vars is gitignored; secrets stay local, never committed.
+
+# Secrets (required for local dev against B2)
+# Backblaze B2 Application Key (secret).
+# Create one at https://secure.backblaze.com/app_keys.htm
+# Shown only once after creation; copy both keyID and applicationKey.
+B2_APPLICATION_KEY = "your-b2-application-key"
+
+# Allowed CORS origins for local development.
+# Comma-separated list.
+# Add frontend dev server origin here.
+# Use "*" to allow all origins (not recommended for production).
+ALLOWED_ORIGINS = "http://localhost:8787,http://localhost:5173"
+
+# Optional
+# Enable [CACHE], [SIGN], [B2] debug logs in `wrangler dev` terminal output.
+DEBUG = "true"
+
+# NOTE!
+# Public vars are defined in wrangler.toml [vars] (not secrets):
+# B2_APPLICATION_KEY_ID, B2_ENDPOINT, BUCKET_NAME, ALLOW_LIST_BUCKET,
+# RCLONE_DOWNLOAD, ALLOWED_HEADERS, CDN_VERSION

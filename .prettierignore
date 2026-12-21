@@ -1,0 +1,18 @@
+# wrangler
+.wrangler/**
+
+# gitHub workflows
+.github/
+
+# ignore node_modules
+node_modules
+
+# ignore logs
+*.log
+pnpm-debug.log*
+
+# ignore environment files
+.dev.vars**
+**.dev.vars**
+**.dev.vars
+!.dev.vars.example
