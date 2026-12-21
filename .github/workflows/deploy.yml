@@ -9,6 +9,7 @@ on:
       - 'wrangler.toml'
       - 'package.json'
       - 'pnpm-lock.yaml'
+      - '.node-version'
   workflow_dispatch:
 
 concurrency:
